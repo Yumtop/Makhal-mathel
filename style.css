@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image: url(pexels-ella-olsson-572949-1640773.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+.navbar {
+    background-color: rgba(5, 50, 100, 0.9); 
+    width: 100%; 
+    margin: 10px;
+    height: 200px;
+    justify-content: space-between;
+    align-items: center;
+}
+h1 {
+    text-align: center;
+    font-size: 30px;
+    padding-top: 10px;
+}
+.navbar ul {
+    display: flex;
+    padding: 2px 100px;
+    list-style: none;
+    float: right;
+}
+.navbar li {
+    margin-left: 20px;
+}
+.navbar a {
+    text-decoration: none;
+    color: brown;
+    padding: 10px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.navbar a:hover {
+    color: goldenrod;
+}
+.navbar img {
+    width: 120px;
+    margin-left: 585px;
+}
+.ordernow {
+    font-size: 50px;
+    border-radius: 14px;
+    background-color: rgba(10, 15, 220, 0.5);
+    color: white;
+    font-weight: bolder;
+    width: 260px;
+    padding: 5px;
+    margin-top: 320px;
+    margin-left: 500px;
+    text-decoration: none;
+    text-align: center;
+}
+.ordernow:hover {
+    background-color:aqua;
+    color: brown;
+}
+.tasty {
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 150px;
+    color: lightseagreen;
+    margin-left: 150px;
+}
+    h2 {
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-name: bounce;
+    animation-timing-function: ease-in;
+}
+@keyframes bounce {
+    0%{
+        transform: scalex(1.1);
+    }
+    50% {
+        transform: scalex(1.8);
+    }
+    100% {
+        transform: translatex(0);
+    }
+    }
+    
+    
+    
+    

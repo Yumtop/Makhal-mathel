@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <style>
+        body {
+            background-image: url("premium_photo-1673108852141-e8c3c22a4a22.avif");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 100px;
+            color:brown;
+            font-weight: bold;
+        }
+        .order {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .order #address {
+            width: 500px;
+            height: 50px;
+            font-size: 20px;
+        }
+        .order #number {
+            width: 60px;
+            height: 20px;
+        }
+        button {
+            width: 150px;
+            height: 25px;
+            background-color: blue;
+            color: antiquewhite;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: greenyellow;
+            color:brown;
+        }
+        .order #name {
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Order Your Food</h1>
+    <div class="order">
+       <label>Identify your food</label>
+        <select id="food">
+            <option value=""> --------Select--------
+                <option value="Chicken Tandoori full">Chicken Tandoori full</option>
+                <option value="Chicken Tandoori half">Chicken Tandoori half</option>
+                <option value="Butter Chicken full">Chicken Butter full</option>
+                <option value="Butter Chicken half">Butter Chicken half</option>
+                <option value="Butter Naan">Butter Naan</option>
+                <option value="Chicken Samosa">Chicken Samosa</option>
+                <option value="Chicken Nugget">Chicken Nugget</option>
+                <option value="Chicken Sausage">Chicken Sausage</option>
+            </option>
+            </select>   
+            <br>
+            <br>
+             <label>Minimum number of pieces </label>
+             <input id="number" type="number" />
+             <br>
+             <br>
+             <label>Name</label>
+             <input id="name" type="text">
+             <br>
+             <br>
+             <label>Mobile number</label>
+             <input type="contact number">
+             <br>
+             <br>
+             <label>Address</label>
+             <input id="address" type="address">
+             <br>
+             <br>
+             <button>Submit</button>
+    </div>
+    </form>
+</body>
+</html>
